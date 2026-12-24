@@ -40066,12 +40066,6 @@
       "tenantId": "pg"
     },
     {
-      "rolecode": "CND_VENDOR",
-      "actionid": 4849,
-      "actioncode": "",
-      "tenantId": "pg"
-    },
-    {
       "rolecode": "CND_FACILITY_CEMP",
       "actionid": 4849,
       "actioncode": "",
@@ -40079,18 +40073,6 @@
     },
     {
       "rolecode": "FIELD_INSPECTOR",
-      "actionid": 4849,
-      "actioncode": "",
-      "tenantId": "pg"
-    },
-    {
-      "rolecode": "EMPLOYEE",
-      "actionid": 4849,
-      "actioncode": "",
-      "tenantId": "pg"
-    },
-    {
-      "rolecode": "CSR",
       "actionid": 4849,
       "actioncode": "",
       "tenantId": "pg"
