@@ -15782,6 +15782,17 @@
       "path": ""
     },
     {
+      "id": 10010,
+      "name": "Detail Search Pet registration application",
+      "url": "/pet-services/pet-registration/_detailsearch",
+      "displayName": "Detail Search Pet Application",
+      "orderNumber": 3,
+      "enabled": false,
+      "serviceCode": "pet-services",
+      "code": "null",
+      "path": ""
+    },
+    {
       "id": 2611,
       "name": "PTR_CREATE_PET_APPLICATION",
       "url": "digit-ui-card",
@@ -31874,6 +31885,17 @@
       "orderNumber": 4,
       "enabled": false,
       "serviceCode": "cnd-service",
+      "code": "null",
+      "path": ""
+    },
+    {
+      "id": 4851,
+      "name": "Detail Search Tree Pruning application",
+      "url": "/tp-services/tree-pruning/v1/_detailsearch",
+      "displayName": "Detail Search Tree Pruning application",
+      "orderNumber": 4,
+      "enabled": false,
+      "serviceCode": "tp-services",
       "code": "null",
       "path": ""
     }

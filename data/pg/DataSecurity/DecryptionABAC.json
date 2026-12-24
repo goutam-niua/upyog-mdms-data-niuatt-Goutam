@@ -2079,6 +2079,12 @@
                 "jsonPath": "*/pmobilenumber"
               },
               "accessType": "PLAIN"
+            },
+            {
+              "attribute": {
+                "jsonPath": "*/pemailid"
+              },
+              "accessType": "PLAIN"
             }
           ]
         }
